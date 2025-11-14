@@ -1,0 +1,32 @@
+name: testing_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_driver:
+    sdk: flutter
+  go_router: ^16.3.0
+  provider: ^6.1.5+1
+  permission_handler: ^11.3.1
+  fluttertoast: ^8.2.4
+  url_launcher: ^6.3.2
+  telephony:
+    git:
+      url: https://github.com/shounakmulay/telephony.git
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  test: ^1.26.2
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
